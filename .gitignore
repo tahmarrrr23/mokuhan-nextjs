@@ -8,7 +8,8 @@
 __MACOSX/
 .AppleDouble
 .LSOverride
-Icon[]
+Icon[
+]
 
 # Resource forks
 ._*
@@ -29,7 +30,8 @@ Icon[]
 .file
 .disk_label*
 lost+found
-.HFS+ Private Directory Data[]
+.HFS+ Private Directory Data[
+]
 
 # Directories potentially created on remote AFP share
 .AppleDB
@@ -87,63 +89,63 @@ tmbootpicker.efi
 # shared with a team, so only uncomment them if they are local-only in your
 # project.
 
-# PLAN.md
-# WARP.md
-# CRUSH.md
-# QWEN.md
+PLAN.md
+WARP.md
+CRUSH.md
+QWEN.md
 
 # OpenAI Codex
-# AGENTS.md
-# .codex/
+AGENTS.md
+.codex/
 
 # Aider
 .aider.input.history
 .aider.chat.history.md
 .aider.llm.history
 .aider.tags.cache.v*
-# .aiderignore
+.aiderignore
 
 # Claude Code
 .claude/*.local.json
 .claude/**/*.log
 .claude/worktrees/
 CLAUDE.local.md
-# .claude/
+.claude/
 
 # Gemini CLI
-# GEMINI.md
+GEMINI.md
 gemini-debug.log
 .gemini-clipboard/
-# .gemini/
+.gemini/
 
 # Mistral Vibe
-# .vibe/
-# .vibe/config.toml
-# .vibe/hooks.toml
+.vibe/
+.vibe/config.toml
+.vibe/hooks.toml
 
 # Cursor AI
-# .cursorrules
-# .cursor/
-# .cursor.json
-# .cursor-settings.yaml
+.cursorrules
+.cursor/
+.cursor.json
+.cursor-settings.yaml
 
 # Continue
-# .continue/
-# .continuerc.json
+.continue/
+.continuerc.json
 
 # Cline
-# .cline/
-# .clinerules
-# cline.json
+.cline/
+.clinerules
+cline.json
 
 # Other agent/editor project config
-# .warp/
-# .crush/
-# .codeium/
-# .deepseek/
-# .amazon-codewhisperer/
-# .tabnineignore
-# .tabnine/
+.warp/
+.crush/
+.codeium/
+.deepseek/
+.amazon-codewhisperer/
+.tabnineignore
+.tabnine/
 
 # Agent tool output written into the project
 .playwright-mcp/
@@ -151,15 +153,15 @@ gemini-debug.log
 .superpowers/
 
 # GitHub Copilot
-# .github/copilot-instructions.md
+.github/copilot-instructions.md
 
 # Windsurf Editor
-# .windsurfrules
-# .windsurf/
+.windsurfrules
+.windsurf/
 
 # Replit AI Development
-# .replit
-# replit.nix
+.replit
+replit.nix
 
 ###----------------###
 ###  GitHub: Node  ###
