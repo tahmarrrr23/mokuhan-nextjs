@@ -1,15 +1,12 @@
+import "@/styles/globals.css";
+
 import type { Metadata } from "next";
 
 import { Header } from "@/components/layout/header/header";
-import { globalFont } from "@/styles/fonts";
 
 export const metadata: Metadata = {
-  title: {
-    default: "Mokuhan Next.js",
-    template: "%s | Mokuhan Next.js",
-  },
-  description:
-    "Mokuhan is a traditional woodblock printing process, focused on carving, ink, and manual printing.",
+  title: { default: "Mokuhan Next.js", template: "%s | Mokuhan Next.js" },
+  description: "Where wood meets ink, silence becomes art.",
 };
 
 export default function RootLayout({
@@ -19,7 +16,7 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en">
-      <body className={globalFont.className}>
+      <body>
         <Header environment={process.env.NODE_ENV} />
         <main>{children}</main>
       </body>

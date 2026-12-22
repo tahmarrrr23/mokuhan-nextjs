@@ -1,11 +1,5 @@
 {
-  "[css]": {
-    "editor.codeActionsOnSave": {
-      "source.fixAll.biome": "explicit"
-    },
-    "editor.formatOnSave": true
-  },
-  "[typescript][typescriptreact]": {
+  "[typescript][typescriptreact][css]": {
     "editor.codeActionsOnSave": {
       "source.fixAll.biome": "explicit"
     },
