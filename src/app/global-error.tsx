@@ -1,7 +1,5 @@
 "use client";
 
-import { globalFont } from "@/styles/fonts";
-
 export default function GlobalError({
   retry,
 }: {
@@ -10,7 +8,7 @@ export default function GlobalError({
 }) {
   return (
     <html lang="en">
-      <body className={globalFont.className}>
+      <body>
         <title>Something went wrong | Mokuhan Next.js</title>
         <main>
           <section>
