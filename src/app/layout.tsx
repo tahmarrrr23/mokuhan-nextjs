@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+
 import { Header } from "@/components/layout/header/header";
 import { globalFont } from "@/styles/fonts";
 
